@@ -1,0 +1,72 @@
+/* Bright Luxury 3D Smart Villa Theme — Scoped to /security */
+
+.security-page {
+  background: linear-gradient(160deg, #f0f7ff 0%, #ffffff 48%, #fdf8ef 100%);
+  color: #0f172a;
+  overflow-x: hidden;
+}
+
+.security-page ::selection {
+  background: rgba(14, 165, 233, 0.22);
+  color: #0f172a;
+}
+
+/* Bright Architectural Frosted Glass */
+.sec-glass-bright {
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(203, 213, 225, 0.85);
+}
+
+/* Glowing CTA Button */
+.sec-glow-btn {
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 28px -6px rgba(2, 132, 199, 0.42);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sec-glow-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px -6px rgba(2, 132, 199, 0.58);
+}
+
+/* Hero entrance */
+@keyframes secHeroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sec-hero-enter {
+  animation: secHeroFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sec-hero-enter-delay-1 {
+  animation: secHeroFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+.sec-hero-enter-delay-2 {
+  animation: secHeroFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+}
+
+.sec-hero-enter-delay-3 {
+  animation: secHeroFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sec-hero-enter,
+  .sec-hero-enter-delay-1,
+  .sec-hero-enter-delay-2,
+  .sec-hero-enter-delay-3,
+  .animate-pulse,
+  .animate-ping {
+    animation: none !important;
+  }
+}

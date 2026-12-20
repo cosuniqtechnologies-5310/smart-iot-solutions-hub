@@ -29,6 +29,12 @@ export default function Navbar() {
             Home
           </Link>
           <Link
+            href="/security"
+            className={`nav-link ${pathname === "/security" ? "active" : ""}`}
+          >
+            CCTV &amp; Security
+          </Link>
+          <Link
             href="/products"
             className={`nav-link ${pathname === "/products" ? "active" : ""}`}
           >
@@ -100,6 +106,13 @@ export default function Navbar() {
             className={`block py-3 border-b border-gray-50 ${pathname === "/" ? "text-[#cfa85e] font-bold" : "text-gray-800 font-medium"}`}
           >
             Home
+          </Link>
+          <Link
+            href="/security"
+            onClick={() => setIsMobileMenuOpen(false)}
+            className={`block py-3 border-b border-gray-50 ${pathname === "/security" ? "text-[#cfa85e] font-bold" : "text-gray-800 font-medium"}`}
+          >
+            CCTV &amp; Security
           </Link>
           <Link
             href="/products"
